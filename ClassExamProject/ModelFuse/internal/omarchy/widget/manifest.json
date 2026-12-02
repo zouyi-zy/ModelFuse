@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "usemodelfuse.modelfuse",
+  "name": "modelfuse",
+  "version": "1.0.0",
+  "author": "modelfuse",
+  "license": "MIT",
+  "description": "modelfuse's icon in the bar: a click drops down its panel, a right click opens its window.",
+  "kinds": ["bar-widget"],
+  "entryPoints": {
+    "barWidget": "Widget.qml"
+  },
+  "barWidget": {
+    "displayName": "modelfuse",
+    "description": "Pick every agent's model from the bar: a click drops down modelfuse's panel, a right click opens its window.",
+    "category": "AI",
+    "aliases": ["modelfuse"],
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
